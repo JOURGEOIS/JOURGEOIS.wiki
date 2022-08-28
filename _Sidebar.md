@@ -17,7 +17,7 @@
 5️⃣ 개발 착수 
 
   5.1 [프로젝트 구조](https://github.com/JOURGEOIS/JOURGEOIS/wiki/5.-%EA%B0%9C%EB%B0%9C-%EC%B0%A9%EC%88%98)  
-  5.2 [상세 기능](https://github.com/JOURGEOIS/JOURGEOIS/wiki/Detailed-Features)  -- 새로운 리드미로 교체
+  5.2 [상세 기능](https://github.com/JOURGEOIS/JOURGEOIS/wiki/5.-%EA%B0%9C%EB%B0%9C-%EC%B0%A9%EC%88%98-(%EC%83%81%EC%84%B8-%EA%B8%B0%EB%8A%A5))  -- 새로운 리드미로 교체
 
 6️⃣ 테스트 
 
